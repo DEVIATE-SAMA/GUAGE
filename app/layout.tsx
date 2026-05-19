@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono, Noto_Sans_JP } from "next/font/google";
 import "./globals.css";
 import { LenisProvider } from "@/components/providers/LenisProvider";
@@ -32,6 +32,11 @@ export const metadata: Metadata = {
   title: "CYBERWEAR // NEO-TOKYO",
   description:
     "Streetwear from Sector 9. Issued for the 2086 incident. EST. 2086 / NEO-TOKYO / GRID.SECTOR.9",
+};
+
+export const viewport: Viewport = {
+  themeColor: "#050507",
+  colorScheme: "dark",
 };
 
 export default function RootLayout({
